@@ -1,26 +1,16 @@
-audiohaven/
-├─ main.rs
-├─ app.rs
-├─ audio/
-│  ├─ mod.rs
-│  ├─ player.rs
-│  └─ sinks.rs
-├─ data/
-│  ├─ button.rs
-│  ├─ layout.rs
-│  ├─ storage.rs
-│  └─ mod.rs
-├─ ui/
-│  ├─ dock/
-│  │  ├─ modules/
-│  │  │  ├─ devices.rs
-│  │  │  ├─ mixer.rs
-│  │  │  ├─ soundboard.rs
-│  │  │  └─ mod.rs
-│  │  ├─ manager.rs
-│  │  └─ tabs.rs
-│  ├─ grid.rs
-│  ├─ layout.rs
-│  ├─ sidebar.rs
-│  ├─ topbar.rs
-│  └─ mod.rs
+# AudioHaven - Python Dependencies
+
+# VR / SteamVR Integration
+openvr>=1.26.701
+
+# Numerical calculations and VR tracking
+numpy>=1.24.0
+
+# Image rendering for HavenVR
+Pillow>=10.1.0
+
+# Desktop GUI
+PySide6>=6.6.0
+
+# Audio file handling
+soundfile>=0.12.1
