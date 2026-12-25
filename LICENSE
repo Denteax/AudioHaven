@@ -1,27 +1,75 @@
-MIT Non-Commercial License
+AudioHaven Non-Commercial License (ANCL) 1.0
+
+Copyright (c) 2026 Denteax
+
+1. Grant of Rights
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use, study, copy, modify, and distribute the Software, subject to the conditions outlined in this license.
+
+This license permits personal, educational, hobbyist, research, and community use.
+
+2. Non-Commercial Use
+
+The Software may not be used for commercial purposes without prior written permission from the copyright holder.
+
+Commercial use includes, but is not limited to:
+
+Selling the Software or copies of it.
+Including the Software in paid products or commercial software bundles.
+Offering paid services based on the Software.
+Using the Software as part of a business activity intended to generate revenue.
+Monetizing modified or derivative versions of the Software.
+
+Commercial use requires a separate written agreement or explicit permission from the copyright holder.
+
+3. Modification and Redistribution
+
+Users are permitted to:
+
+Modify the source code.
+Create and maintain forks.
+Distribute original or modified copies.
+Publish modifications and improvements.
+Contribute changes and improvements to the original project.
+
+All redistribution must remain subject to this license.
+
+Redistributed copies, including modified versions, must include:
+
+A copy of this license.
+The original copyright notice.
+Appropriate attribution to the original project and its author.
+
+Modified versions must clearly indicate that changes have been made and must not misrepresent themselves as the official AudioHaven release.
+
+4. Attribution
+
+The original copyright notice and this license must be included in all copies or substantial portions of the Software.
+
+The project name "AudioHaven", the name "HavenVR", and associated branding are not automatically licensed for use as the name or branding of third-party projects.
+
+5. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. Third-Party Components
+
+This license applies only to the original AudioHaven project and its components authored by the copyright holder.
+
+Third-party libraries, dependencies, and external components remain subject to their respective licenses and terms.
+
+7. Termination
+
+Any violation of the conditions of this license automatically terminates the permissions granted under it.
+
+Permissions may be reinstated upon correction of the violation, subject to applicable law and the copyright holder's approval where required.
+
+8. Commercial Licensing
+
+For commercial licensing inquiries or requests for exceptions to the non-commercial restrictions, please contact the copyright holder.
+
+AudioHaven Non-Commercial License (ANCL) 1.0
 
 Copyright (c) 2025 Denteax
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the “Software”), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, and/or sublicense copies of
-the Software, provided that the Software is not used for commercial purposes.
-
-Commercial use includes, but is not limited to: selling copies of the Software,
-offering paid services that rely on the Software, redistributing it as part of
-a paid product, or using it in contexts intended for profit.
-
-Non-commercial use includes personal, educational, hobbyist, research, or
-community projects that do not generate direct income.
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
